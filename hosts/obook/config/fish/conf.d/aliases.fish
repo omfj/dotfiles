@@ -7,6 +7,7 @@ abbr -a lla "lsd -la"
 abbr -a lt "lsd --tree"
 
 # Neovim
+abbr -a v "nvim"
 abbr -a n "nvim"
 
 # Common git commands
