@@ -71,7 +71,7 @@ name = "python"
 language-servers = ["basedpyright", "ruff"]
 roots = ["pyproject.toml", "setup.py", ".git"]
 auto-format = true
-formatter = { command = "ruff", args = ["format", "--stdin-filename", "file.py", "-q", "-"] }
+formatter = { command = "ruff", args = ["format", "--stdin-filename", "%{buffer_name}", "-q", "-"] }
 
 [[language]]
 name = "go"
@@ -88,54 +88,54 @@ auto-format = true
 name = "typescript"
 language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.ts"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "tsx"
 language-servers = ["typescript-language-server", "vscode-eslint-language-server", "tailwindcss-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.tsx"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "javascript"
 language-servers = ["typescript-language-server", "vscode-eslint-language-server"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.js"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "jsx"
 language-servers = ["typescript-language-server", "vscode-eslint-language-server", "tailwindcss-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.jsx"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "html"
 language-servers = ["vscode-html-language-server", "tailwindcss-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.html"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "css"
 language-servers = ["vscode-css-language-server", "tailwindcss-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.css"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "json"
 auto-format = true
-formatter = { command = "prettierd", args = ["file.json"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "svelte"
 language-servers = ["svelteserver", "tailwindcss-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.svelte"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "astro"
 language-servers = ["astro-ls"]
 auto-format = true
-formatter = { command = "prettierd", args = ["file.astro"] }
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "lua"
@@ -157,8 +157,8 @@ formatter = { command = "taplo", args = ["format", "-"] }
 [[language]]
 name = "markdown"
 language-servers = ["marksman", "harper-ls"]
-auto-format = false
-formatter = { command = "prettierd", args = ["file.md"] }
+auto-format = true
+formatter = { command = "prettierd", args = ["%{buffer_name}"] }
 
 [[language]]
 name = "yaml"
@@ -174,7 +174,7 @@ formatter = { command = "ktlint", args = ["--stdin", "--format"] }
 [[language]]
 name = "htmldjango"
 scope = "source.htmldjango"
-file-types = ["html"]
+file-types = [{ glob = "*.django.html" }]
 roots = []
 
 [[grammar]]

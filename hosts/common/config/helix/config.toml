@@ -59,9 +59,22 @@ L = "goto_next_buffer"
 
 [keys.normal.space]
 i = ":toggle lsp.display-inlay-hints"
+space = "file_picker"
+"," = "buffer_picker"
 
 [keys.normal.space.c]
 f = ":format"
+a = "code_action"
+s = "symbol_picker"
+
+[keys.normal.space.x]
+x = "workspace_diagnostics_picker"
+X = "diagnostics_picker"
+
+[keys.normal.space.s]
+s = "symbol_picker"
+d = "diagnostics_picker"
+D = "workspace_diagnostics_picker"
 
 [keys.insert]
 C-s = ["normal_mode", ":write"]
