@@ -1,0 +1,59 @@
+{
+  "AutofillAddressEnabled": false,
+  "AutofillCreditCardEnabled": false,
+  "DNSOverHTTPS": {
+    "Enabled": true,
+    "Fallback": false,
+    "Locked": true,
+    "ProviderURL": "https://dns.quad9.net/dns-query"
+  },
+  "DisableFeedbackCommands": true,
+  "DisableFirefoxStudies": true,
+  "DisableFormHistory": true,
+  "DisableProfileImport": true,
+  "DisableRemoteImprovements": true,
+  "DisableSetDesktopBackground": true,
+  "DisableTelemetry": true,
+  "EnableTrackingProtection": {
+    "BaselineExceptions": false,
+    "Category": "strict",
+    "ConvenienceExceptions": false,
+    "Cryptomining": true,
+    "EmailTracking": true,
+    "Fingerprinting": true,
+    "Locked": true,
+    "SuspectedFingerprinting": true,
+    "Value": true
+  },
+  "FirefoxSuggest": {
+    "ImproveSuggest": false,
+    "Locked": true,
+    "SponsoredSuggestions": false,
+    "WebSuggestions": false
+  },
+  "NetworkPrediction": false,
+  "OfferToSaveLogins": false,
+  "OverrideFirstRunPage": "",
+  "OverridePostUpdatePage": "",
+  "PasswordManagerEnabled": false,
+  "SearchEngines": {
+    "Default": "DuckDuckGo",
+    "PreventInstalls": true,
+    "Remove": [
+      "Google",
+      "Wikipedia (en)",
+      "YouTube"
+    ]
+  },
+  "SearchSuggestEnabled": false,
+  "UserMessaging": {
+    "ExtensionRecommendations": false,
+    "FeatureRecommendations": false,
+    "FirefoxLabs": false,
+    "Locked": true,
+    "MoreFromMozilla": false,
+    "SkipOnboarding": true,
+    "UrlbarInterventions": false,
+    "WhatsNew": false
+  }
+}
